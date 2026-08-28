@@ -1,3 +1,0 @@
-User-agent: *
-
-Sitemap: https://yuechuhaoxi020609.github.io/sitemap.xml
