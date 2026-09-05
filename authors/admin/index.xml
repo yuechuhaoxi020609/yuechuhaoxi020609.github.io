@@ -5,12 +5,20 @@
     <link>https://yuechuhaoxi020609.github.io/authors/admin/</link>
       <atom:link href="https://yuechuhaoxi020609.github.io/authors/admin/index.xml" rel="self" type="application/rss+xml" />
     <description>Haofei Hou</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 21:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jun 2026 21:00:00 +0000</lastBuildDate>
     <image>
       <url>https://yuechuhaoxi020609.github.io/authors/admin/avatar_hu7626f4531530d615c20d2429b82315e6_186595_270x270_fill_lanczos_center_3.png</url>
       <title>Haofei Hou</title>
       <link>https://yuechuhaoxi020609.github.io/authors/admin/</link>
     </image>
+    
+    <item>
+      <title>Linear Temporal Logic Translation via Human-Inspired Self-Constrained Reasoning for Robot Task Specification</title>
+      <link>https://yuechuhaoxi020609.github.io/publication/nl2ltl/</link>
+      <pubDate>Mon, 01 Jun 2026 21:00:00 +0000</pubDate>
+      <guid>https://yuechuhaoxi020609.github.io/publication/nl2ltl/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>BioPIE: A Biomedical Protocol Information Extraction Dataset for Experiment Understanding</title>
